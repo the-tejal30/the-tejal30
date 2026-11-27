@@ -20,7 +20,7 @@
   
 - 🌱 I’m currently exploring more frontend technologies to become an expert
 
-- 👩‍💻 Know me more <a href="https://tejalwani-portfolio.vercel.app/" style="text-decoration: none;">Portfolio</a>
+- 👩‍💻 Know me more <a href="https://tejalwani.portfilio.live/" style="text-decoration: none;">Portfolio</a>
 
 - 📝 Feel free to reach out to me here: <a href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&source=mailto&to=tejalwani2000@gmail.com" style="text-decoration: none;">Email</a>
 
